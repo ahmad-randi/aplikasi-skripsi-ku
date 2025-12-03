@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="c28222d3-0b1c-47ca-b68f-d8846d444e56">
+	<property name="ireport.zoom" value="1.000000000000002"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+    diagnosa.`kode_diagnosa` AS kode_diagnosa,
+    diagnosa.`kode_pelanggan` AS kode_pelanggan,
+    pelanggan.`nama_pelanggan`,
+    diagnosa.`nama_kerusakan` AS nama_kerusakan,
+    diagnosa.`gejala` AS gejala,
+    diagnosa.`solusi` AS solusi,
+    diagnosa.`tanggal_diagnosa` AS tanggal_diagnosa
+FROM
+    diagnosa
+JOIN pelanggan ON diagnosa.`kode_pelanggan` = pelanggan.`kode_pelanggan`;]]>
+	</queryString>
+	<field name="kode_diagnosa" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="kode_pelanggan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_pelanggan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="nama_kerusakan" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="gejala" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="solusi" class="java.lang.String">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<field name="tanggal_diagnosa" class="java.time.LocalDateTime">
+		<fieldDescription><![CDATA[]]></fieldDescription>
+	</field>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="110" splitType="Stretch">
+			<staticText>
+				<reportElement x="185" y="39" width="283" height="62" uuid="94a3c1d5-f396-4aa5-9fa6-ada030de42e5"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<text><![CDATA[Jl. Duri Pulo I No.2, Duri Pulo, Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10140, Telpon. 081212325496]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="108" width="555" height="1" uuid="66b82469-aa80-42f0-ab7e-83b070b89ff8"/>
+			</line>
+			<staticText>
+				<reportElement x="185" y="19" width="283" height="20" uuid="4fa40387-de6d-44e8-811d-c43945f0b278"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[OMSON SERVICE]]></text>
+			</staticText>
+			<image>
+				<reportElement x="85" y="18" width="168" height="80" uuid="f40ada6f-dd24-4839-ab3f-28a1778920d4"/>
+				<imageExpression><![CDATA["D:\\Documents\\NetBeansProjects\\Sistem-pakar-diagnosis-kerusakan-smartphone-android\\src\\image\\Logo_265x265.png"]]></imageExpression>
+			</image>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="22" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="555" height="20" uuid="669428eb-b60f-41c5-ab69-67d0ec94e319"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="14"/>
+				</textElement>
+				<text><![CDATA[Laporan Data Hasil Diagnosis]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="0" y="0" width="92" height="19" backcolor="#3333FF" uuid="a0725cd1-6a3f-416d-9d20-525e3e480e71"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="92" y="0" width="92" height="19" backcolor="#3333FF" uuid="a47ef391-16de-40b2-9003-72aaf5b41ede"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="184" y="0" width="92" height="19" backcolor="#3333FF" uuid="63f89926-d9e9-4134-b68a-589af0790d51"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="276" y="0" width="92" height="19" backcolor="#3333FF" uuid="f0dee07a-404e-4fd2-9100-a17afad49f66"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="368" y="0" width="95" height="19" backcolor="#3333FF" uuid="a0a133c0-45c9-4a47-9b34-6e5a09ad8aca"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="463" y="0" width="92" height="19" backcolor="#3333FF" uuid="320c5086-88fa-4b6f-964a-0dafa2f37c58"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="0" width="92" height="20" forecolor="#FFFFFF" uuid="77ae6492-ed64-40c5-9a8a-9472cccf7078"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kode]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="92" y="0" width="92" height="20" forecolor="#FFFFFF" uuid="dbcc2a88-3226-474f-aaf3-a14b148df6cb"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Nama]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="184" y="0" width="92" height="20" forecolor="#FFFFFF" uuid="94d2dd36-36df-42de-bcc9-69094c969467"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kerusakan]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="276" y="0" width="92" height="20" forecolor="#FFFFFF" uuid="2ce39661-cf4f-4d1b-a57f-811b4ed58553"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Gejala]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="368" y="0" width="95" height="20" forecolor="#FFFFFF" uuid="ec85780d-b007-44cd-b5f9-3095a48ea97c"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Solusi]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="463" y="0" width="92" height="20" forecolor="#FFFFFF" uuid="7605ac5f-a025-4a70-96f2-c391898efd0d"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Tanggal]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="50" splitType="Stretch">
+			<rectangle>
+				<reportElement x="92" y="0" width="92" height="49" uuid="d6476914-4b7e-45db-8a73-b28753fdfe05"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="463" y="0" width="92" height="49" uuid="c098e78b-ef43-454d-89ea-6971f4303184"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="368" y="0" width="95" height="49" uuid="e710da0d-cffa-49d7-89c4-96942be9711c"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="184" y="0" width="92" height="49" uuid="93119909-6c9c-428f-8d1f-b0959b292e84"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="276" y="0" width="92" height="49" uuid="e632169d-44ae-4f3f-a2ea-84e7ae49a8ba"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="92" height="49" uuid="e4368d8a-d7a1-473a-abb7-798cbbdef68b"/>
+			</rectangle>
+			<textField>
+				<reportElement x="0" y="0" width="92" height="50" uuid="6a1bfb9a-b5e0-4206-b0bb-0e06945fc4f2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{kode_diagnosa}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="92" y="0" width="92" height="50" uuid="f45d27c9-b623-48e3-8f6b-fe3e3fef1aa9"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama_pelanggan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="184" y="0" width="92" height="50" uuid="3d2e3e69-4b86-4bf4-a789-48b088bad61f"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nama_kerusakan}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="276" y="0" width="92" height="50" uuid="4581a94d-906d-48ea-95da-2f1d1e8e9632"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{gejala}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="368" y="0" width="95" height="50" uuid="a41c96c2-3459-4fe4-bbf4-b45e8aa4852e"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{solusi}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="463" y="0" width="92" height="50" uuid="10fd7935-4a09-41f9-95e0-27eab63ea261"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[""+$F{tanggal_diagnosa}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="151" splitType="Stretch">
+			<staticText>
+				<reportElement x="346" y="31" width="198" height="24" uuid="08511de6-f350-4589-9a35-e1a6b191dd8c"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Mengetahui, Pemilik]]></text>
+			</staticText>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="346" y="10" width="198" height="20" uuid="15d884af-2157-4af3-bd7d-11cee48c82ca"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Jakarta, "+new SimpleDateFormat("EEEE dd MMMM yyyy", new java.util.Locale("id")).format(new Date())]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="380" y="127" width="132" height="20" uuid="b69199bd-69a7-46ea-b4ed-f0a796f79832"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Muhamad soni]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="3" width="555" height="1" uuid="df481f88-cf1f-4d28-bf19-054fbddd7414"/>
+			</line>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

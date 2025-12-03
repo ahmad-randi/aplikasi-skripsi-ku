@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="null" language="groovy" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="def33299-621b-4ab2-b6cf-2c9ff34e9198">
+	<property name="ireport.zoom" value="1.3310000000000037"/>
+	<property name="ireport.x" value="0"/>
+	<property name="ireport.y" value="0"/>
+	<queryString language="SQL">
+		<![CDATA[SELECT
+     gejala.`kode_gejala` AS gejala_kode_gejala,
+     gejala.`deskripsi_gejala` AS gejala_deskripsi_gejala
+FROM
+     `gejala` gejala]]>
+	</queryString>
+	<field name="gejala_kode_gejala" class="java.lang.String"/>
+	<field name="gejala_deskripsi_gejala" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="94" splitType="Stretch">
+			<image>
+				<reportElement x="89" y="8" width="150" height="80" uuid="b02be576-f12e-4bb0-97e3-9c9396fa2929"/>
+				<imageExpression><![CDATA["D:\\Documents\\NetBeansProjects\\Sistem-pakar-diagnosis-kerusakan-smartphone-android\\src\\image\\Logo_265x265.png"]]></imageExpression>
+			</image>
+			<staticText>
+				<reportElement x="185" y="12" width="283" height="20" uuid="59ae99d0-c4d9-4109-ab70-d1a6a4024c06"/>
+				<textElement textAlignment="Center">
+					<font fontName="Arial" size="14" isBold="true"/>
+				</textElement>
+				<text><![CDATA[OMSON SERVICE]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="185" y="32" width="283" height="62" uuid="7db96558-5dba-46f2-a88f-61c046237bc8"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<text><![CDATA[Jl. Duri Pulo I No.2, Duri Pulo, Kecamatan Gambir, Kota Jakarta Pusat, Daerah Khusus Ibukota Jakarta 10140, Telpon. 081212325496]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="93" width="555" height="1" uuid="e5c391a5-f64e-4c65-b1b9-b5b8c7fa52d6"/>
+			</line>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="20" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="0" width="555" height="20" uuid="8f274ecc-d690-40f9-8767-2e5882cabb04"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="14"/>
+				</textElement>
+				<text><![CDATA[Laporan Data Gejala]]></text>
+			</staticText>
+		</band>
+	</pageHeader>
+	<columnHeader>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="0" y="0" width="174" height="19" forecolor="#000000" backcolor="#3333FF" uuid="79857f1d-9eb6-4b11-ad41-825d7f1e6b26"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="174" y="0" width="381" height="19" forecolor="#000000" backcolor="#3333FF" uuid="319650d3-ab79-4b65-9887-1646ec84de5b"/>
+			</rectangle>
+			<staticText>
+				<reportElement x="0" y="0" width="174" height="20" forecolor="#FFFFFF" uuid="e074c5eb-b121-44d8-bf2f-455f7135f822"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Kode Gejala]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="174" y="0" width="381" height="20" forecolor="#FFFFFF" uuid="d9d2e7d8-0c8e-46c8-8e01-79aaf29a2e96"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="12" isBold="true"/>
+				</textElement>
+				<text><![CDATA[ Deskripsi Gejala]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="20" splitType="Stretch">
+			<rectangle>
+				<reportElement x="174" y="0" width="381" height="19" uuid="3f439a03-405b-4c4a-b365-03b49831c890"/>
+			</rectangle>
+			<rectangle>
+				<reportElement x="0" y="0" width="174" height="19" uuid="98394685-052b-478d-9b65-2d810c2f5b1b"/>
+			</rectangle>
+			<textField>
+				<reportElement x="0" y="0" width="174" height="20" uuid="4e061c8a-0907-4de3-ace5-bf3f5a3ae0c2"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{gejala_kode_gejala}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="174" y="0" width="381" height="20" uuid="f747e038-43c3-45ac-9d52-a2aefce9be2c"/>
+				<textElement verticalAlignment="Middle">
+					<font fontName="Arial" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[" "+$F{gejala_deskripsi_gejala}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="152" splitType="Stretch">
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="340" y="10" width="198" height="20" uuid="1c64ea74-aadd-4b8c-9ac8-f899d1071bab"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA["Jakarta, "+new SimpleDateFormat("EEEE dd MMMM yyyy", new java.util.Locale("id")).format(new Date())]]></textFieldExpression>
+			</textField>
+			<staticText>
+				<reportElement x="374" y="127" width="132" height="20" uuid="21f4272d-01f2-42ca-9247-bdf2e79ae0fb"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Muhamad soni]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="389" y="31" width="103" height="24" uuid="d52fccc8-f592-4774-9940-6477fcc2fe46"/>
+				<textElement textAlignment="Center" verticalAlignment="Middle">
+					<font fontName="Times New Roman" size="12"/>
+				</textElement>
+				<text><![CDATA[Mengetahui, Pemilik]]></text>
+			</staticText>
+			<line>
+				<reportElement x="0" y="4" width="555" height="1" uuid="67c9ce5f-0123-445f-ae41-62db6b089c7c"/>
+			</line>
+		</band>
+	</columnFooter>
+	<pageFooter>
+		<band height="54" splitType="Stretch"/>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
